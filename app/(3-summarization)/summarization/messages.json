@@ -2,201 +2,1045 @@
   {
     "id": 1,
     "author": {
-      "name": "Olivia Davis",
-      "initials": "OD",
+      "name": "Speaker2",
+      "initials": "S2",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "2 hours ago",
-    "content": "What's the update re the client feedback on the latest design?"
+    "content": "Goedemiddag, morgen Ron van den Banden techniek met Aaron."
   },
   {
     "id": 2,
     "author": {
-      "name": "James Smith",
-      "initials": "JS",
+      "name": "Speaker1",
+      "initials": "S1",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "1 hour ago",
-    "content": "Client is happy with the design changes. We can proceed to the next phase."
+    "content": "Julia Solutions met Jasper, goedemorgen."
   },
   {
     "id": 3,
     "author": {
-      "name": "Emma Thompson",
-      "initials": "ET",
+      "name": "Speaker1",
+      "initials": "S1",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "45 minutes ago",
-    "content": "Great to hear! Do we have an updated timeline for the next deliverables?"
+    "content": "Ja?"
   },
   {
     "id": 4,
     "author": {
-      "name": "Liam Johnson",
-      "initials": "LJ",
+      "name": "Speaker2",
+      "initials": "S2",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "40 minutes ago",
-    "content": "I'm working on that. Should have something by end of day."
+    "content": "Goedemorgen, wij hebben een website bij jullie lopen."
   },
   {
     "id": 5,
     "author": {
-      "name": "Sophia Martinez",
-      "initials": "SM",
+      "name": "Speaker1",
+      "initials": "S1",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "30 minutes ago",
-    "content": "I'll need the finalized timeline to plan out the marketing strategy."
+    "content": "Ja."
   },
   {
     "id": 6,
     "author": {
-      "name": "Olivia Davis",
-      "initials": "OD",
+      "name": "Speaker2",
+      "initials": "S2",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "25 minutes ago",
-    "content": "Liam, do you need any help with the timeline?"
+    "content": "En nu is de vraag, wij hebben een tweede website erbij gekregen, maar dat is voor de autohandel."
   },
   {
     "id": 7,
     "author": {
-      "name": "Liam Johnson",
-      "initials": "LJ",
+      "name": "Speaker2",
+      "initials": "S2",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "20 minutes ago",
-    "content": "Thanks Olivia, but I think I've got it under control. I'll let you know if anything changes."
+    "content": "Dus die krijg je altijd bij zo'n module erbij, zeg maar."
   },
   {
     "id": 8,
     "author": {
-      "name": "Emma Thompson",
-      "initials": "ET",
+      "name": "Speaker2",
+      "initials": "S2",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "15 minutes ago",
-    "content": "Quick question: has anyone reached out to the vendor about the new software licenses?"
+    "content": "Is het mogelijk dat die gekoppeld kan worden, dat die bij ons bovenaan in de balk komt te staan onder occasions?"
   },
   {
     "id": 9,
     "author": {
-      "name": "James Smith",
-      "initials": "JS",
+      "name": "Speaker1",
+      "initials": "S1",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "10 minutes ago",
-    "content": "I can handle that. I'll send them an email today."
+    "content": "En je bedoelt Ron van Empel op die andere site of andersom?"
   },
   {
     "id": 10,
     "author": {
-      "name": "Sophia Martinez",
-      "initials": "SM",
+      "name": "Speaker1",
+      "initials": "S1",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "8 minutes ago",
-    "content": "Thanks, James. Let us know what they say."
+    "content": "Ja."
   },
   {
     "id": 11,
     "author": {
-      "name": "Olivia Davis",
-      "initials": "OD",
+      "name": "Speaker1",
+      "initials": "S1",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "5 minutes ago",
-    "content": "Just a reminder: we have the client call tomorrow at 3 PM. Please be prepared with your updates."
+    "content": "Ja."
   },
   {
     "id": 12,
     "author": {
-      "name": "Liam Johnson",
-      "initials": "LJ",
+      "name": "Speaker2",
+      "initials": "S2",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "3 minutes ago",
-    "content": "Got it. I'll make sure to have the timeline ready by then."
+    "content": "Andersom, dus zeg maar op onze site Ron van den Banden techniek, of ronvanenpel.nl of zoiets is dat nu."
   },
   {
     "id": 13,
     "author": {
-      "name": "Emma Thompson",
-      "initials": "ET",
+      "name": "Speaker2",
+      "initials": "S2",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "1 minute ago",
-    "content": "I'll prepare the slides for the presentation. Anything specific we need to include?"
+    "content": "En dat die doorgelinkt wordt naar die site toe."
   },
   {
     "id": 14,
     "author": {
-      "name": "James Smith",
-      "initials": "JS",
+      "name": "Speaker2",
+      "initials": "S2",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "just now",
-        "content": "Emma, make sure to include the latest design changes and the feedback summary from the client."
+    "content": "Want dat is een losse site en dat is voor de autoverkoop."
   },
   {
     "id": 15,
     "author": {
-      "name": "Sophia Martinez",
-      "initials": "SM",
+      "name": "Speaker1",
+      "initials": "S1",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "just now",
-    "content": "Also, add a slide on the marketing strategy timeline once we have it finalized."
+    "content": "Ga ik even doorverbinden als je een momentje hebt."
   },
   {
     "id": 16,
     "author": {
-      "name": "Olivia Davis",
-      "initials": "OD",
+      "name": "Speaker2",
+      "initials": "S2",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "just now",
-    "content": "Good point, Sophia. Emma, let's also include a brief on the expected deliverables for the next phase."
+    "content": "Ja, is goed. Dankjewel."
   },
   {
     "id": 17,
     "author": {
-      "name": "Emma Thompson",
-      "initials": "ET",
+      "name": "Speaker1",
+      "initials": "S1",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "just now",
-    "content": "Got it. I'll work on that and share a draft by EOD."
+    "content": "Ron met Wim, goedemorgen."
   },
   {
     "id": 18,
     "author": {
-      "name": "Liam Johnson",
-      "initials": "LJ",
+      "name": "Speaker2",
+      "initials": "S2",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "just now",
-    "content": "Sounds good. I'll review the draft once it's ready."
+    "content": "Aaron."
   },
   {
     "id": 19,
     "author": {
-      "name": "James Smith",
-      "initials": "JS",
+      "name": "Speaker1",
+      "initials": "S1",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "just now",
-    "content": "I'll make sure the client has the latest documents before the call."
+    "content": "Aaron, kijk, kijk, de zoon."
   },
   {
     "id": 20,
     "author": {
-      "name": "Olivia Davis",
-      "initials": "OD",
+      "name": "Speaker1",
+      "initials": "S1",
       "avatarSrc": "/placeholder-user.jpg"
     },
-    "timestamp": "just now",
-    "content": "Thanks, everyone. Let's aim to have everything ready by tomorrow morning so we have time for a final review."
+    "content": "Hallo."
+  },
+  {
+    "id": 21,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, ja, ja. Hallo."
+  },
+  {
+    "id": 22,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Hoe is het met jou?"
+  },
+  {
+    "id": 23,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Goed, goed. En bij jou?"
+  },
+  {
+    "id": 24,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, goed."
+  },
+  {
+    "id": 25,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Goed, zeker."
+  },
+  {
+    "id": 26,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Mooi, mooi."
+  },
+  {
+    "id": 27,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja."
+  },
+  {
+    "id": 28,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ik weet niet of hij er al een beetje op uitgelegd is."
+  },
+  {
+    "id": 29,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, jij wilde een site doorlinken, maar Jasper begreep volgens mij nog niet helemaal precies hoe."
+  },
+  {
+    "id": 30,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Of hij had niet direct een antwoord."
+  },
+  {
+    "id": 31,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Hij zei, kan jij heel eventjes..."
+  },
+  {
+    "id": 32,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja?"
+  },
+  {
+    "id": 33,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, we hebben een extra site die je krijgt bij de modules voor autoverkoop."
+  },
+  {
+    "id": 34,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Die hebben een website voor ons gemaakt, maar nu is de vraag of jullie hem gewoon een link maken eigenlijk vanaf Ron van den Hempel."
+  },
+  {
+    "id": 35,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja."
+  },
+  {
+    "id": 36,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Kunnen doorlinken, zeg maar vanaf ronvanempel.nl. Ja, zeg maar zo'n linkje bovenin met occasions."
+  },
+  {
+    "id": 37,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja."
+  },
+  {
+    "id": 38,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja."
+  },
+  {
+    "id": 39,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja."
+  },
+  {
+    "id": 40,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, dat kan wel."
+  },
+  {
+    "id": 41,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Dat is geen punt."
+  },
+  {
+    "id": 42,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "En ik ga heel even kijken."
+  },
+  {
+    "id": 43,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ik zit even op de site te kijken."
+  },
+  {
+    "id": 44,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Want wil je dat dan in het menu?"
+  },
+  {
+    "id": 45,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, dus je hebt autobanden, velgen, specialisaties, APK."
+  },
+  {
+    "id": 46,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "En dat we daar dan een knop occasions na te maken."
+  },
+  {
+    "id": 47,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, dat is geen punt."
+  },
+  {
+    "id": 48,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "En kan jij die URL naar ons mailen?"
+  },
+  {
+    "id": 49,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Welke van de nieuwe URL waar je naartoe wil linken?"
+  },
+  {
+    "id": 50,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "En dan kunnen we ook wel bij occasions."
+  },
+  {
+    "id": 51,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Je hebt bij uitlijnen en uitlaten velgen richten."
+  },
+  {
+    "id": 52,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Zeg maar in het midden. Kunnen we ook wel een button maken met een autootje, een icoontje en daar ook dat bij zetten."
+  },
+  {
+    "id": 53,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "En dan dat dat gewoon doorgelinkt wordt, zeg maar. Oké. Ja, bovenin denk ik. Lekker weten, dat is mooi."
+  },
+  {
+    "id": 54,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "En even kijken, want hij begint nu alweer wat te verouderen natuurlijk, de website. Want een bedrijfsfilmpje, weet jij zo ongeveer wat dat kost? Ik hang hier niet."
+  },
+  {
+    "id": 55,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "En een beetje aan natuurlijk hoeveel film, hoeveel snap je, wat voor of je een heel script wil of dat je zegt, nou er moeten gewoon even wat beelden gemaakt worden."
+  },
+  {
+    "id": 56,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Op een honderd euro aan of iets maar ja eigenlijk wat wat we nu hebben dat is leuk maar dan even weer wat modern is zeg maar."
+  },
+  {
+    "id": 57,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, dat denk ik ook ja. Maar toch vanuit jullie ziet het er nog oud uit."
+  },
+  {
+    "id": 58,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ik zei net tegen Brian terwijl we hier zaten te bellen van het ziet er eigenlijk nog wel leuk uit."
+  },
+  {
+    "id": 59,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Tenminste moderne dit is alweer vijf jaar oud ja dat zeker weten het is niet dat je het is niet dat je denkt van waar komen we nou terecht."
+  },
+  {
+    "id": 60,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Zeg maar ziet er wel het mooi nee en die site ook ziet echt nog wel nog lekker fris uit zeg maar ja maar het is misschien veel veranderd voor."
+  },
+  {
+    "id": 61,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Maar ja ja bij jou vooral personeel dus eigenlijk alleen ik heb mijn vader en."
+  },
+  {
+    "id": 62,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Jullie daar of niet oh ja ja precies dus dan heb je eigenlijk ja ja ja dat is."
+  },
+  {
+    "id": 63,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Mijn broer zijn nog en de rest is alles veranderd ja ja maar ja dat is op altijd met dit soort filmpjes vervelend ja ja dus dan wil je eigenlijk ook naar."
+  },
+  {
+    "id": 64,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Zich ja en de eigenlijk zo min mogelijk want jij weet me nooit wanneer ze gaan. En nu roepen ze van ze blijven voor altijd en volgende week zeggen ze op."
+  },
+  {
+    "id": 65,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "De medewerkers weer dat dat is altijd hetzelfde verhaal ja ja ik denk dat je voor zo'n nieuw filmpje, even wat nieuwe beelden maken, rond de duizend euro."
+  },
+  {
+    "id": 66,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, dat is nog allemaal wat we doen."
+  },
+  {
+    "id": 67,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, dat was het denk ik wel."
+  },
+  {
+    "id": 68,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "En jij mailt dan eventjes welke URL we daarin kunnen zetten."
+  },
+  {
+    "id": 69,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, wat is jouw e-mail?"
+  },
+  {
+    "id": 70,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Want dan pak ik hem even zelf."
+  },
+  {
+    "id": 71,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Wim at mediasolutions.nl"
+  },
+  {
+    "id": 72,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "En als je inderdaad een filmpje wil, dan geef je een gil, hè?"
+  },
+  {
+    "id": 73,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, helemaal goed."
+  },
+  {
+    "id": 74,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, dat komt helemaal goed."
+  },
+  {
+    "id": 75,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "En voor de rest is er denk ik niks."
+  },
+  {
+    "id": 76,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, tenminste, bovenin staat nog het oude logo."
+  },
+  {
+    "id": 77,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Oké, ja."
+  },
+  {
+    "id": 78,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Zou je die kunnen veranderen naar het nieuwe logo?"
+  },
+  {
+    "id": 79,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, zeker. Hebben wij die al?"
+  },
+  {
+    "id": 80,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Dat denk ik wel, want hij staat ook in het filmpje bij jullie."
+  },
+  {
+    "id": 81,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, dan zet dat even in die mail erbij."
+  },
+  {
+    "id": 82,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "En dan als wij inderdaad die niet hebben, dan hoor jij dat wel even van ons."
+  },
+  {
+    "id": 83,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Eventueel zouden we de site ook nog iets breder kunnen maken, zie ik."
+  },
+  {
+    "id": 84,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Want hij is nu vrij smal."
+  },
+  {
+    "id": 85,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja?"
+  },
+  {
+    "id": 86,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Op het moment dat alles wat breder opgebouwd wordt."
+  },
+  {
+    "id": 87,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Dat is voor ons geen hele grote aanpassing."
+  },
+  {
+    "id": 88,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Dan is het ook weer wat moderner op grotere schermen."
+  },
+  {
+    "id": 89,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Kijk, tegenwoordig zitten de meeste mensen natuurlijk wel op een mobiel."
+  },
+  {
+    "id": 90,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Maar als we een grote scherm hebben, dan denk ik..."
+  },
+  {
+    "id": 91,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ik zou het even kunnen inschatten."
+  },
+  {
+    "id": 92,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "En dan laat ik jou dat even weten in de mail."
+  },
+  {
+    "id": 93,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, dan is het altijd... Ja, is dat duur of is dat... Ja, dat is goed."
+  },
+  {
+    "id": 94,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja? Dan weet je dat precies."
+  },
+  {
+    "id": 95,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "En je kunt het niet naar donkere mode zetten, denk ik, of niet?"
+  },
+  {
+    "id": 96,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Nee."
+  },
+  {
+    "id": 97,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Nee, nu niet, maar dat zou, ja, als jij zegt van ik wil iets met donkere modus, kan ik daar ook wel een inschatting voor laten maken."
+  },
+  {
+    "id": 98,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, dat is ook misschien wel mooi tegenwoordig."
+  },
+  {
+    "id": 99,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, ik weet niet of dat, kijk, nu heb je wel de blauw, grijs, wit, zeg maar, het is ook wel heel fris, zeg maar."
+  },
+  {
+    "id": 100,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Nee."
+  },
+  {
+    "id": 101,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ik weet niet of dat, nee, ik weet niet of dat je nou, want dan krijg je zo'n gele balk met witte tekst en dan in een zwarte achtergrond."
+  },
+  {
+    "id": 102,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Of dat nou echt, zeg maar, verkoopbevorderend is, snap je?"
+  },
+  {
+    "id": 103,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Het is een leuke gadget."
+  },
+  {
+    "id": 104,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ik denk niet per se dat dat echt de investering waard is."
+  },
+  {
+    "id": 105,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Of dat mensen nou zoveel blijer zijn, dat je zoveel meer klanten trekt daardoor."
+  },
+  {
+    "id": 106,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Snap je wat ik bedoel?"
+  },
+  {
+    "id": 107,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Denk ik niet."
+  },
+  {
+    "id": 108,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Dan houden we dat even lekker zo."
+  },
+  {
+    "id": 109,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Dan ga ik jou even een mailtje sturen."
+  },
+  {
+    "id": 110,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Ja, helemaal goed."
+  },
+  {
+    "id": 111,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Top."
+  },
+  {
+    "id": 112,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Top."
+  },
+  {
+    "id": 113,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Dankjewel."
+  },
+  {
+    "id": 114,
+    "author": {
+      "name": "Speaker2",
+      "initials": "S2",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Dankjewel."
+  },
+  {
+    "id": 115,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Oké, werk terug."
+  },
+  {
+    "id": 116,
+    "author": {
+      "name": "Speaker1",
+      "initials": "S1",
+      "avatarSrc": "/placeholder-user.jpg"
+    },
+    "content": "Hoi."
   }
 ]

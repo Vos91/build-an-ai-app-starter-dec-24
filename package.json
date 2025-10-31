@@ -7,8 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "extraction": "tsx app/\\(1-extraction\\)/extraction.ts",
-    "classification": "tsx app/\\(2-classification\\)/classification.ts"
+    "extraction": "tsx \"app/(1-extraction)/extraction.ts\"",
+    "classification": "tsx \"app/(2-classification)/classification.ts\"",
+    "chatbot": "tsx \"app/(5-chatbot)/chatbot.ts\""
   },
   "dependencies": {
     "@ai-sdk/openai": "^1.0.6",

@@ -3,29 +3,44 @@
  * @see https://v0.dev/t/LAB8BBR90Is
  * Documentation: https://v0.dev/docs#integrating-generated-code-into-your-nextjs-app
  */
-import { CardContent, Card } from "@/components/ui/card";
+import { CardContent, Card } from '@/components/ui/card';
 
 type SummaryCardProps = {
   headline: string;
   context: string;
   discussionPoints: string;
   takeaways: string;
+  headline_nl: string;
+  context_nl: string;
+  discussionPoints_nl: string;
+  takeaways_nl: string;
 };
 
 export function SummaryCard({
   headline,
   discussionPoints,
   takeaways,
-  context
+  context,
+  headline_nl,
+  context_nl,
+  discussionPoints_nl,
+  takeaways_nl,
 }: SummaryCardProps) {
   return (
     <Card>
-      <CardContent className="space-y-4">
-        <h2 className="text-xl font-semibold pt-4">{headline}</h2>
-        <ul className="list-disc space-y-2 pl-5 text-sm">
+      <CardContent className='space-y-4'>
+        <h2 className='text-xl font-semibold pt-4'>{headline}</h2>
+        <ul className='list-disc space-y-2 pl-5 text-sm'>
           <li>{context}</li>
           <li>{discussionPoints}</li>
           <li>{takeaways}</li>
+          <hr className='my-4' />
+          <h2 className='text-xl font-semibold pt-4'>{headline_nl}</h2>
+          <ul className='list-disc space-y-2 pl-5 text-sm'>
+            <li>{context_nl}</li>
+            <li>{discussionPoints_nl}</li>
+            <li>{takeaways_nl}</li>
+          </ul>
         </ul>
       </CardContent>
     </Card>
